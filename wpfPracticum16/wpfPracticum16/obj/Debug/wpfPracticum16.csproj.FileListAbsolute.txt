@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\bin\Debug\wpfPracticum16.exe.config
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\bin\Debug\wpfPracticum16.exe
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\bin\Debug\wpfPracticum16.pdb
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\MainWindow.g.cs
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\App.g.cs
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16_MarkupCompile.cache
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16_MarkupCompile.lref
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\MainWindow.baml
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.g.resources
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.Properties.Resources.resources
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.csproj.GenerateResource.cache
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.exe
+C:\Users\User\source\repos\wpfPracticum16\wpfPracticum16\obj\Debug\wpfPracticum16.pdb
